@@ -1,0 +1,24 @@
+{
+  "name": "deploywisp",
+  "version": "1.0.0",
+  "description": "An easily deployed WISP server",
+  "homepage": "https://github.com/tf7software/deployWisp#readme",
+  "bugs": {
+    "url": "https://github.com/tf7software/deployWisp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tf7software/deployWisp.git"
+  },
+  "license": "AGPL-3.0-or-later",
+  "author": "Mecury Network, RHW",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "@mercuryworkshop/wisp-js": "^0.3.3",
+    "update": "^0.7.4"
+  }
+}
